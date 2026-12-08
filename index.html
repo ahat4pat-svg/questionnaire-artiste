@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ton site d'artiste : quelques questions</title>
+<style>
+:root{--c1:#d9482b;--c2:#e5a23a;--c3:#2f6f8f;--c4:#6a8f3a;--c5:#8a3f74;--c6:#c96a3c;--papier:#f2ece2;--papier2:#e9e1d3;--encre:#1e1a16;--doux:#6b6258;--ocre:#a8542b;--vert:#3f5a4c;--ligne:#cfc4b2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papier);color:var(--encre);font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.5;
+background-image:radial-gradient(circle at 12% 6%,rgba(217,72,43,.10),transparent 32%),radial-gradient(circle at 92% 22%,rgba(47,111,143,.10),transparent 30%),radial-gradient(circle at 80% 78%,rgba(229,162,58,.12),transparent 35%),radial-gradient(circle at 8% 90%,rgba(138,63,116,.09),transparent 30%)}
+main{max-width:680px;margin:0 auto;padding:56px 22px 90px}
+header{margin-bottom:44px}
+.sur{font-family:system-ui,sans-serif;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ocre);margin:0 0 14px}
+h1{font-size:clamp(2rem,6vw,2.9rem);line-height:1.08;margin:0 0 18px;font-weight:600;letter-spacing:-.01em}
+h1 em{color:var(--ocre);font-style:italic}
+.intro{color:var(--doux);font-size:1.08rem;margin:0}
+.palette{display:flex;gap:10px;margin:0 0 26px}
+.palette i{display:block;width:30px;height:26px;border-radius:58% 42% 55% 45%/52% 60% 40% 48%;box-shadow:inset -3px -4px 0 rgba(0,0,0,.12),inset 3px 3px 0 rgba(255,255,255,.25)}
+.palette i:nth-child(2){border-radius:45% 55% 40% 60%/60% 45% 55% 40%;transform:rotate(12deg)}
+.palette i:nth-child(3){border-radius:60% 40% 50% 50%/40% 55% 45% 60%;transform:rotate(-8deg)}
+.palette i:nth-child(4){border-radius:50% 50% 62% 38%/55% 40% 60% 45%;transform:rotate(20deg)}
+.palette i:nth-child(5){border-radius:40% 60% 45% 55%/50% 62% 38% 50%}
+.palette i:nth-child(6){border-radius:55% 45% 50% 50%/45% 50% 50% 55%;transform:rotate(-15deg)}
+.coup{display:block;width:100%;max-width:360px;height:34px;margin:26px 0 0}
+.hachures{position:absolute;right:-10px;top:30px;width:150px;height:150px;opacity:.16;pointer-events:none;
+background:repeating-linear-gradient(-38deg,var(--encre) 0 1px,transparent 1px 7px);-webkit-mask:radial-gradient(circle,#000 35%,transparent 70%);mask:radial-gradient(circle,#000 35%,transparent 70%)}
+header{position:relative}
+h1 em{background:linear-gradient(transparent 62%,rgba(229,162,58,.45) 62%,rgba(229,162,58,.45) 92%,transparent 92%);padding:0 .08em}
+fieldset{border:0;border-top:1px solid var(--ligne);margin:0;padding:30px 0 26px}
+legend{font-size:1.22rem;font-weight:600;padding:0;margin-bottom:4px;float:left;width:100%}
+legend .n{display:inline-grid;place-items:center;width:34px;height:30px;margin-right:12px;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:700;color:#fff;background:var(--c,var(--ocre));border-radius:58% 42% 55% 45%/52% 60% 40% 48%;vertical-align:2px}
+fieldset{border-top-color:var(--ligne)}
+.aide{clear:both;color:var(--doux);font-size:.95rem;margin:0 0 14px;padding-top:4px}
+.choix{display:flex;flex-wrap:wrap;gap:9px;clear:both}
+.choix label{position:relative;cursor:pointer}
+.choix input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.choix span{display:inline-block;padding:9px 15px;border:1px solid var(--ligne);border-radius:999px;background:rgba(255,255,255,.45);font-family:system-ui,sans-serif;font-size:.93rem;transition:background .15s,border-color .15s,color .15s}
+.choix label:hover span{border-color:var(--encre)}
+.choix input:checked+span{background:var(--c,var(--encre));color:#fff;border-color:var(--c,var(--encre));box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.choix label:hover span{border-color:var(--c,var(--encre))}
+.choix input:focus-visible+span{outline:2px solid var(--c,var(--ocre));outline-offset:2px}
+.autre{display:none;margin-top:12px}
+.autre.ouvert{display:block}
+input[type=text],textarea{width:100%;font:inherit;font-size:1rem;color:var(--encre);background:rgba(255,255,255,.6);border:1px solid var(--ligne);border-radius:10px;padding:11px 13px}
+textarea{min-height:92px;resize:vertical}
+input[type=text]:focus,textarea:focus{outline:2px solid var(--c,var(--ocre));outline-offset:1px;border-color:transparent}
+.fin{margin-top:36px;padding:30px 24px 28px;background:var(--encre);color:var(--papier);border-radius:16px;position:relative;overflow:hidden}
+.fin::before{content:'';position:absolute;left:0;right:0;top:0;height:7px;background:linear-gradient(90deg,var(--c1) 0 17%,var(--c2) 17% 34%,var(--c4) 34% 50%,var(--c3) 50% 67%,var(--c5) 67% 84%,var(--c6) 84%)}
+.fin p{margin:0 0 18px;color:#d9d0c2}
+button{font-family:system-ui,sans-serif;font-size:1rem;font-weight:600;border:0;border-radius:999px;padding:13px 24px;cursor:pointer;background:var(--c1);color:#fff}
+button:hover{filter:brightness(1.08)}
+#resultat{display:none;margin-top:22px}
+#resultat pre{white-space:pre-wrap;font-family:inherit;background:rgba(255,255,255,.07);border-radius:10px;padding:14px;margin:0 0 14px;color:var(--papier);font-size:.95rem}
+#etat{font-family:system-ui,sans-serif;font-size:.9rem;color:#e7c9b5;margin:10px 0 0;min-height:1.2em}
+.sec{background:transparent;border:1px solid #8c8174;color:var(--papier);margin-left:8px}
+footer{margin-top:40px;color:var(--doux);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="hachures" aria-hidden="true"></div>
+  <div class="palette" aria-hidden="true"><i style="background:var(--c1)"></i><i style="background:var(--c2)"></i><i style="background:var(--c4)"></i><i style="background:var(--c3)"></i><i style="background:var(--c5)"></i><i style="background:var(--c6)"></i></div>
+  <p class="sur">Ton site d'artiste</p>
+  <h1>Avant de bâtir ton site, <em>dis-moi qui tu es</em> comme artiste.</h1>
+  <p class="intro">Coche ce qui te ressemble. Tu peux en choisir plusieurs, et « autre » est toujours là. Il n'y a pas de bonne réponse, et si tu ne sais pas, saute la question.</p>
+  <svg class="coup" viewBox="0 0 360 34" preserveAspectRatio="none" aria-hidden="true"><path d="M4 22 C60 8 120 26 180 15 S300 6 356 18" fill="none" stroke="#d9482b" stroke-width="9" stroke-linecap="round" opacity=".85"/><path d="M30 27 C90 18 150 30 210 22 S310 16 340 24" fill="none" stroke="#2f6f8f" stroke-width="4" stroke-linecap="round" opacity=".7"/><path d="M60 12 C110 6 160 14 200 9" fill="none" stroke="#e5a23a" stroke-width="5" stroke-linecap="round" opacity=".8"/></svg>
+</header>
+
+<form id="f" autocomplete="off">
+</form>
+
+<div class="fin">
+  <p>Quand c'est fini, appuie ici. Tes réponses s'affichent, et tu peux les envoyer à ton père.</p>
+  <button type="button" id="voir">Voir mes réponses</button>
+  <div id="resultat">
+    <pre id="texte"></pre>
+    <button type="button" id="envoyer">Envoyer à papa</button><button type="button" class="sec" id="copier">Copier</button>
+    <p id="etat" aria-live="polite"></p>
+  </div>
+</div>
+<footer>Fait avec soin, pour une vieille âme.</footer>
+</main>
+
+<script>
+const Q=[
+ {id:"medium",t:"Ce que tu peins",a:"Avec quoi tu travailles surtout.",multi:1,c:["Huile","Acrylique","Aquarelle","Gouache","Dessin, crayon, fusain","Numérique","Techniques mixtes"]},
+ {id:"sujets",t:"Tes sujets",a:"Ce qui revient le plus dans tes toiles.",multi:1,c:["Des personnes, pour vrai","Portraits","Corps et mouvement","Paysages","Nature et animaux","Abstrait","Imaginaire","Scènes de vie"]},
+ {id:"but",t:"Ton site sert surtout à…",a:"Choisis tout ce que tu veux qu'il fasse.",multi:1,c:["Montrer mes toiles","Vendre mes toiles","Prendre des commandes","Donner des cours","Montrer comment je travaille","Raconter qui je suis"]},
+ {id:"ambiance",t:"L'ambiance du site",a:"Quand quelqu'un arrive sur ton site, il se sent…",multi:1,c:["Dans une galerie, épurée et calme","Dans mon atelier, chaleureux","Dans le noir, dramatique","Dans un carnet de croquis","Dans la couleur, vivant"]},
+ {id:"couleurs",t:"Les couleurs du site",a:"Le site encadre tes toiles : il peut s'effacer ou avoir du caractère.",multi:0,c:["Neutres, mes toiles parlent","Tons de terre","Foncées","Une seule couleur forte","Pareil comme mes toiles"]},
+ {id:"toi",t:"Te montrer, toi",a:"Ce que tu es à l'aise de montrer.",multi:1,c:["Mon visage","Seulement mes mains","Une vidéo de moi qui peins","Seulement mes œuvres"]},
+ {id:"nom",t:"Le nom du site",a:"",multi:0,c:["Mon vrai nom","Un nom d'artiste","Je ne sais pas encore"]},
+ {id:"reseaux",t:"Où tu veux être vue",a:"Les endroits où tu veux montrer ton travail.",multi:1,c:["Instagram","TikTok","YouTube","Pinterest","Aucun pour l'instant"]},
+ {id:"inspi",t:"Trois artistes ou sites que tu aimes",a:"Des noms ou des liens, n'importe quoi qui t'inspire.",texte:1},
+ {id:"phrase",t:"Une phrase sur toi comme artiste",a:"Comme tu la dirais à quelqu'un que tu viens de rencontrer.",texte:1},
+ {id:"plus",t:"Autre chose ?",a:"Une idée, une peur, un rêve pour ton site.",texte:1,long:1}
+];
+const f=document.getElementById("f");
+Q.forEach((q,i)=>{
+  const fs=document.createElement("fieldset");fs.style.setProperty("--c",["var(--c1)","var(--c3)","var(--c2)","var(--c5)","var(--c4)","var(--c6)"][i%6]);
+  const lg=document.createElement("legend");
+  lg.innerHTML='<span class="n">'+String(i+1).padStart(2,"0")+'</span>';
+  lg.appendChild(document.createTextNode(q.t));
+  fs.appendChild(lg);
+  const p=document.createElement("p");p.className="aide";p.textContent=q.a||(q.multi?"":"Un seul choix.");
+  if(!q.texte&&q.multi)p.textContent=(q.a?q.a+" ":"")+"Plusieurs choix possibles.";
+  if(!q.texte&&!q.multi)p.textContent=(q.a?q.a+" ":"")+"Un seul choix.";
+  fs.appendChild(p);
+  if(q.texte){
+    const el=document.createElement(q.long?"textarea":"input");if(!q.long)el.type="text";el.name=q.id;el.setAttribute("aria-label",q.t);fs.appendChild(el);
+  }else{
+    const box=document.createElement("div");box.className="choix";
+    [...q.c,"Autre"].forEach(c=>{
+      const l=document.createElement("label");const inp=document.createElement("input");
+      inp.type=q.multi?"checkbox":"radio";inp.name=q.id;inp.value=c;
+      const s=document.createElement("span");s.textContent=c;l.append(inp,s);box.appendChild(l);
+    });
+    fs.appendChild(box);
+    const au=document.createElement("div");au.className="autre";
+    const ai=document.createElement("input");ai.type="text";ai.name=q.id+"_autre";ai.placeholder="Écris ton autre réponse";ai.setAttribute("aria-label",q.t+" : autre");
+    au.appendChild(ai);fs.appendChild(au);
+    box.addEventListener("change",()=>{const on=box.querySelector('input[value="Autre"]').checked;au.classList.toggle("ouvert",on);if(on)ai.focus();});
+  }
+  f.appendChild(fs);
+});
+function texte(){
+  const lignes=["Mes réponses pour mon site d'artiste",""];
+  Q.forEach(q=>{
+    let v;
+    if(q.texte){v=(f.elements[q.id].value||"").trim();}
+    else{
+      const vals=[...f.querySelectorAll('input[name="'+q.id+'"]:checked')].map(x=>x.value).filter(x=>x!=="Autre");
+      const au=f.querySelector('input[name="'+q.id+'_autre"]');
+      if(f.querySelector('input[name="'+q.id+'"][value="Autre"]').checked&&au.value.trim())vals.push("Autre : "+au.value.trim());
+      v=vals.join(", ");
+    }
+    lignes.push(q.t+" : "+(v||"(pas répondu)"));
+  });
+  return lignes.join("\n");
+}
+const etat=document.getElementById("etat");
+document.getElementById("voir").onclick=()=>{document.getElementById("texte").textContent=texte();document.getElementById("resultat").style.display="block";etat.textContent="";};
+async function copier(){try{await navigator.clipboard.writeText(texte());etat.textContent="Copié. Colle-le dans un message à ton père.";}catch(e){etat.textContent="Sélectionne le texte ci-dessus et copie-le.";}}
+document.getElementById("copier").onclick=copier;
+document.getElementById("envoyer").onclick=async()=>{
+  if(navigator.share){try{await navigator.share({title:"Mes réponses pour mon site",text:texte()});etat.textContent="Envoyé. Merci !";return;}catch(e){if(e.name==="AbortError")return;}}
+  copier();
+};
+</script>
+</body>
+</html>
